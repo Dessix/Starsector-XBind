@@ -1,0 +1,17 @@
+{
+    "id": "xbind",
+    "name": "XBind",
+    "author": "Zoey",
+    "utility": "true",
+    "version": "0.1.0",
+    "description": "Rebind the campaign tab keys and PatchLib's debug panel key, and pick abilities from a radial menu held on the campaign map. Set up in LunaLib's mod settings.",
+    "gameVersion": "0.98.5a-RC9",
+    "jars": ["jars/XBind.jar"],
+    "modPlugin": "xbind.XBindModPlugin",
+    "dependencies": [
+        {"id": "lw_lazylib", "name": "LazyLib"},
+        {"id": "lunalib", "name": "LunaLib"},
+        {"id": "patchlib", "name": "! PatchLib !"},
+        {"id": "staruilib", "name": "StarUILib"}
+    ]
+}
